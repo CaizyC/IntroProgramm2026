@@ -1,0 +1,28 @@
+body{
+    background-color: #416740;
+    color: #f0c104;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    font-size: 30px;
+}
+
+nav{
+    height: 600px;
+    width: 200px;
+    float: left;
+    line-height: 30px;
+    background-color: #ca345a;
+    padding: 5px;
+    margin-bottom: 20px;
+}
+footer{
+    background-color: #ca345a;
+    color: rgb(226, 239, 103);
+    text-align: center;
+    padding: 10px;
+    margin-right: 20px;
+}
+header{
+    text-align: center;
+}
